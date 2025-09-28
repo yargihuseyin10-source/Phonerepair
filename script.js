@@ -1,0 +1,2 @@
+function toggleInfo(btn){let p=btn.nextElementSibling;if(p.classList.contains('hidden')){p.classList.remove('hidden');}else{p.classList.add('hidden');}}
+function submitPayment(e){e.preventDefault();alert('Ödeme işlemi başarıyla simüle edildi ✅');}

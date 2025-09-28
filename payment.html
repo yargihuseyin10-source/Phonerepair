@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ödeme - Telefon Servisi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo">📱 Telefon Servisi</a>
+    <div class="nav-links">
+      <a href="about.html">Hakkımızda</a>
+      <a href="services.html">Hizmetler</a>
+      <a href="pricing.html">Fiyatlar</a>
+      <a href="blog.html">Blog</a>
+      <a href="gallery.html">Galeri</a>
+      <a href="payment.html">Ödeme</a>
+      <a href="contact.html">İletişim</a>
+    </div>
+  </nav>
+</header>
+
+<section class="section container">
+  <h1>Ödeme</h1>
+  <form onsubmit="submitPayment(event)">
+    <input type="text" placeholder="Ad Soyad" required><br>
+    <input type="email" placeholder="E-posta" required><br>
+    <input type="number" placeholder="Tutar" required><br>
+    <select>
+      <option>Kredi Kartı</option>
+      <option>Havale / EFT</option>
+      <option>Kapıda Ödeme</option>
+    </select><br>
+    <button type="submit">Ödeme Yap</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Telefon Servisi</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

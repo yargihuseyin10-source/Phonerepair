@@ -1,0 +1,23 @@
+body{margin:0;font-family:Poppins,Arial,sans-serif;background:#f5f5f5;color:#333}
+.navbar{display:flex;justify-content:space-between;align-items:center;background:#0b2a3b;padding:12px}
+.navbar a{color:#fff;text-decoration:none;margin:0 10px;font-weight:600}
+.navbar a:hover{color:#ff6600}
+.hero{text-align:center;padding:80px 20px;background:linear-gradient(120deg,#0b2a3b,#0e4d64);color:#fff;animation:fadeIn 1s}
+.hero h1{font-size:2.5em;margin-bottom:10px}
+.hero p{font-size:1.2em;margin-bottom:20px}
+.hero .btn{padding:10px 20px;background:#ff6600;color:#fff;text-decoration:none;border-radius:6px;margin:5px;transition:0.3s}
+.hero .btn-alt{background:#fff;color:#0b2a3b}
+.hero .btn:hover{opacity:0.8}
+.section.container{padding:30px;animation:fadeIn 1s}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #ddd;padding:10px;text-align:left}
+.card{background:#fff;padding:20px;margin:10px 0;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+.card button{background:#ff6600;color:#fff;border:none;padding:8px 16px;cursor:pointer;margin-top:10px;border-radius:5px}
+.card button:hover{opacity:0.9}
+.hidden{display:none}
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.gallery-item{background:#ddd;padding:40px;text-align:center;border-radius:8px;transition:transform 0.3s}
+.gallery-item:hover{transform:scale(1.05)}
+footer{text-align:center;padding:20px;background:#0b2a3b;color:#fff;margin-top:40px}
+.contact-info{margin-top:20px}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
